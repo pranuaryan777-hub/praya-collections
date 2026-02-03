@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fdfcf8;
+  color: #0f3d2e;
+}
+
+.header {
+  background: #0f3d2e;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.header span {
+  font-weight: normal;
+}
+
+.hero {
+  height: 55vh;          /* reduce from 100vh */
+  min-height: 380px;     /* keeps it elegant on desktop */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.hero img {
+  max-height: 180px;   /* perfect for boutique */
+  width: auto;
+}
+
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.cat {
+  text-align: center;
+  text-decoration: none;
+  color: #0f3d2e;
+}
+
+.cat img {
+  width: 100%;
+  height: 140px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.product {
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.order {
+  display: inline-block;
+  margin-top: 8px;
+  background: #0f3d2e;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
